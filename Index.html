@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-br"> 
+ <head> 
+  <meta charset="UTF-8"> 
+  <title>Nosso Jogo </title> 
+  <link rel="stylesheet" href="style.css"> 
+ </head> 
+ <body> <!-- FASE 1 --> 
+  <div class="tela ativa" id="fase1"> 
+   <h1>Começa aqui 👀</h1> 
+   <p>Clica nos números</p> 
+   <div class="puzzle" id="puzzle"></div> 
+  </div> <!-- FASE 2 --> 
+  <div class="tela" id="fase2"> 
+   <h1>Certo ou Errado</h1> 
+   <p id="pergunta"></p> <button onclick="responder(true)">Certo</button> <button onclick="responder(false)">Errado</button> 
+  </div> <!-- FASE 3 --> 
+  <div class="tela" id="fase3"> 
+   <h1>Pega a bolinha</h1> 
+   <p>Cliques: <span id="cliques">0</span>/5</p> 
+   <div id="bola"></div> 
+  </div> <!-- FASE 4 --> 
+  <div class="tela" id="fase4"> 
+   <h1>Adivinha </h1> 
+   <p id="dica"></p> 
+   <input id="resposta" placeholder="Digite aqui"> 
+   <br> 
+   <br> <button onclick="verificarResposta()">Responder</button> 
+  </div> <!-- FASE 5 --> 
+  <div class="tela" id="fase5"> 
+   <h1>Nossos filhos </h1> 
+   <p>Digite os nomes:</p> 
+   <input id="nomes" placeholder="Ex: maria e João"> 
+   <br> 
+   <br> <button onclick="verificarNomes()">Confirmar</button> 
+  </div> <!-- FINAL --> 
+  <div class="tela" id="final"> 
+   <h1>Final</h1> 
+   <p>Nosso namoro termina no casamento.</p> 
+  </div> <!-- TELA SECRETA --> 
+  <div class="tela" id="telaSecreta"> 
+   <h1> Segredo</h1> 
+   <p> Se você chegou até aqui,<br> amor sabe q vc é amor da minha vida<br><br> E é por isso que todo dia quando acordo meu, primeiro pensamento é vc, eu acho q ds tá fazendo efeito espero q vc goste foi mto tempo eu te amo mto, e lembre q tudo é por vc e pra vc eu te amo mto </p> 
+  </div> 
+  <script src="script.js"></script> 
+ </body>
+</html>
